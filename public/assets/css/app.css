@@ -1,0 +1,23 @@
+:root{--brand:#e8590c;--brand-dark:#c2410c;--ink:#2b2118;--cream:#fff8f0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff}
+.btn-brand{background:var(--brand);border-color:var(--brand);color:#fff}.btn-brand:hover{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff}
+.btn-outline-brand{border-color:var(--brand);color:var(--brand)}.btn-outline-brand:hover{background:var(--brand);color:#fff}
+.text-brand{color:var(--brand)!important}.bg-cream{background:var(--cream)}
+.navbar-public{background:rgba(43,33,24,.96)}.navbar-public .nav-link{color:#f1e3d3}.navbar-public .nav-link.active,.navbar-public .nav-link:hover{color:#ffa94d}
+.hero{background:linear-gradient(rgba(30,20,10,.72),rgba(30,20,10,.72)),url('../../images/kedai.jpg') center/cover;color:#fff;padding:7rem 0 6rem}
+.stat-card{border:0;border-radius:1rem;box-shadow:0 4px 18px rgba(0,0,0,.07)}
+.stat-card .icon{width:3rem;height:3rem;border-radius:.8rem;display:grid;place-items:center;font-size:1.4rem}
+.card-sarana{border:0;border-radius:1rem;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.08);transition:transform .15s,box-shadow .15s}
+.card-sarana:hover{transform:translateY(-4px);box-shadow:0 10px 26px rgba(0,0,0,.14)}
+.card-sarana img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.footer{background:var(--ink);color:#d9c9b8}
+/* admin */
+.admin-wrap{display:flex;min-height:100vh;background:#f4f5f9}
+.sidebar{width:250px;background:#1f2937;color:#cbd5e1;flex-shrink:0}
+.sidebar .brand{padding:1.1rem 1.25rem;font-weight:700;color:#fff;border-bottom:1px solid #374151}
+.sidebar a{display:flex;gap:.7rem;align-items:center;padding:.7rem 1.25rem;color:#cbd5e1;text-decoration:none}
+.sidebar a:hover,.sidebar a.active{background:#374151;color:#fff;border-left:3px solid var(--brand);padding-left:calc(1.25rem - 3px)}
+.admin-main{flex:1;min-width:0}.topbar{background:#fff;border-bottom:1px solid #e5e7eb;padding:.75rem 1.5rem}
+.thumb{width:64px;height:48px;object-fit:cover;border-radius:.4rem}
+@media(max-width:991px){.admin-wrap{flex-direction:column}.sidebar{width:100%}.sidebar nav{display:flex;overflow-x:auto}}
+.login-bg{min-height:100vh;background:linear-gradient(rgba(30,20,10,.65),rgba(30,20,10,.65)),url('../../images/kedai.jpg') center/cover;display:grid;place-items:center}

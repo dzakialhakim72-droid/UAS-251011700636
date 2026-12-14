@@ -1,0 +1,15 @@
+# Contoh konfigurasi Wasmer Edge (ganti nama jadi app.yaml lalu isi owner & name).
+# Pastikan sudah cek dokumentasi Wasmer terbaru sebelum deploy.
+kind: wasmer.io/App.v0
+name: sarana-kantin-alhasra
+owner: GANTI_DENGAN_AKUN_WASMER
+package: .
+capabilities:
+  database:
+    engine: mysql
+env:
+  APP_ENV: production
+  APP_DEBUG: "false"
+  APP_KEY: "GANTI_DENGAN_HASIL_php_artisan_key:generate_--show"
+  SESSION_DRIVER: database
+  CACHE_STORE: file
